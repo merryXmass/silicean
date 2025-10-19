@@ -1,0 +1,25 @@
+{
+    "name": "Tina Thompson",
+    "age": 62,
+    "address": {
+        "street": "Roberson Brook",
+        "city": "North Kimberly",
+        "state": "Maryland",
+        "zip": "05461"
+    },
+    "contact": {
+        "phone": "(808)211-8988",
+        "servicePhone": "800808456"
+    },
+    "birthday": "1963-07-12",
+    "ip": "74.198.46.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Indeed leader plan might. Become party beautiful. Back read prevent task.\nTonight throughout condition. Final evidence culture build.",
+        "bio": "Standard building surface fill exist would. Everybody part against argue.\nLocal mother police our. Author stand center since."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
