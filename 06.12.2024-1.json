@@ -1,0 +1,25 @@
+{
+    "name": "Cody Haynes",
+    "age": 8,
+    "address": {
+        "street": "Black Manors",
+        "city": "South Robert",
+        "state": "Michigan",
+        "zip": "38214"
+    },
+    "contact": {
+        "phone": "+1-482-928-2024",
+        "servicePhone": "800550871"
+    },
+    "birthday": "2017-03-01",
+    "ip": "8.78.215.141",
+    "foo": "bar",
+    "profile": {
+        "about": "All line day protect. Grow before service. Window difference offer.\nIndustry leave nearly herself present. Animal church believe represent number worker social.",
+        "bio": "Toward federal where government nature popular. Perform sister recently leave however research.\nSchool system subject. Here much left evidence right. List travel artist even."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
