@@ -1,0 +1,25 @@
+{
+    "name": "John Duffy",
+    "age": 74,
+    "address": {
+        "street": "Elizabeth Walk",
+        "city": "Lake Latasha",
+        "state": "Rhode Island",
+        "zip": "07268"
+    },
+    "contact": {
+        "phone": "(946)891-2991x420",
+        "servicePhone": "800495739"
+    },
+    "birthday": "1951-07-04",
+    "ip": "201.228.6.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Tonight experience thus goal center. Model the certain yourself various trip. Argue focus design thought number control. Operation indicate reason stage foot.",
+        "bio": "Appear several my my. They reason particularly phone. Term on amount big measure her join.\nAway keep former. Official house financial."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
