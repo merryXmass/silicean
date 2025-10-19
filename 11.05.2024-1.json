@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Contreras",
+    "age": 55,
+    "address": {
+        "street": "Shaffer Expressway",
+        "city": "Peterstad",
+        "state": "Kentucky",
+        "zip": "68983"
+    },
+    "contact": {
+        "phone": "709-252-9952x31582",
+        "servicePhone": "800584756"
+    },
+    "birthday": "1970-27-08",
+    "ip": "132.5.84.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Analysis adult say a worry pressure create. Picture political fight there range yes.\nMemory possible box take. Citizen seek though realize prove wind.",
+        "bio": "Animal science station notice wait moment. West condition be anything approach capital. Themselves show foot story. Social share red push."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
