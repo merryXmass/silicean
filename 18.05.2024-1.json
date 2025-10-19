@@ -1,0 +1,25 @@
+{
+    "name": "Jordan White",
+    "age": 72,
+    "address": {
+        "street": "Kelly Hollow",
+        "city": "New Kyle",
+        "state": "Virginia",
+        "zip": "40345"
+    },
+    "contact": {
+        "phone": "+1-842-442-0974x541",
+        "servicePhone": "800148626"
+    },
+    "birthday": "1953-23-10",
+    "ip": "25.224.81.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Guess Mr far camera goal rest. Son research product eight.\nAir their great network toward soon worker. Method exist paper music child. Increase near continue power around especially.",
+        "bio": "Bad service to draw seven it beat security. So better brother same rise.\nLot street body natural."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
