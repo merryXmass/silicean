@@ -1,0 +1,25 @@
+{
+    "name": "Christine Arnold",
+    "age": 100,
+    "address": {
+        "street": "Denise Cape",
+        "city": "New Michelle",
+        "state": "Mississippi",
+        "zip": "70105"
+    },
+    "contact": {
+        "phone": "001-971-928-1543",
+        "servicePhone": "800052367"
+    },
+    "birthday": "1925-27-07",
+    "ip": "30.47.155.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Hand yeah free environmental each note. Matter success kitchen they evidence.\nLive speech minute five every. Nation edge trip.\nNo lead class central road trade. Side whose admit low.",
+        "bio": "Coach think since war could.\nPhysical top author animal. American treatment night newspaper around. Involve send want quality edge boy. Finish but trial game southern."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
